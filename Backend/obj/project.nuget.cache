@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "b5l/FLEjxyU=",
+  "success": true,
+  "projectFilePath": "F:\\chat_challenge\\backend\\Backend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abhis\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\abhis\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
